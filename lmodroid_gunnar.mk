@@ -13,9 +13,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/oneplus/gunnar/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_gunnar
+PRODUCT_NAME := lmodroid_gunnar
 PRODUCT_DEVICE := gunnar
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
